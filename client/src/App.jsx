@@ -9,7 +9,6 @@ import PublicRoute from './components/routing/PublicRoute';
 import SuperAdminRoute from './components/routing/SuperAdminRoute';
 import ClubAdminRoute from './components/routing/ClubAdminRoute';
 
-
 import HomePage from './pages/HomePage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';

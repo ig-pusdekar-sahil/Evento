@@ -39,7 +39,7 @@ const analyticsRoutes = require('./routes/analyticsRoutes');
 const userRoutes = require('./routes/userRoutes');
 
 app.use('/api/auth', authRoutes);
-app.use('/api/venues', venueRoutes);
+app.use('/api/venues', venueRoutes);  
 app.use('/api/events', eventRoutes); 
 app.use('/api/bookings', bookingRoutes);
 app.use('/api/registrations', registrationRoutes); 
